@@ -29,18 +29,18 @@
 
 ## План подготовки
 
-| # | Тема | Статус | Заметки |
-|---|------|--------|---------|
-| 1 | Compute | ⬜ | |
-| 2 | Storage | ⬜ | |
-| 3 | Network | ⬜ | |
-| 4 | IAM & Security | ⬜ | |
-| 5 | Managed Databases | ⬜ | |
-| 6 | Kubernetes | ⬜ | |
-| 7 | CI/CD | ⬜ | |
-| 8 | Terraform | ⬜ | |
-| 9 | Monitoring & Logging | ⬜ | |
-| 10 | Serverless | ⬜ | |
+| #   | Тема                 | Статус                                        | Заметки                       |
+| --- | -------------------- | --------------------------------------------- | ----------------------------- |
+| 1   | Compute              | <input type="checkbox" unchecked id="697603"> | Платформы, диски, snapshot'ы  |
+| 2   | Storage              | <input type="checkbox" unchecked id="4938d9"> | Object Storage, S3 API        |
+| 3   | Network              | <input type="checkbox" unchecked id="7fb0ea"> | VPC, подсети, security groups |
+| 4   | IAM & Security       | <input type="checkbox" unchecked id="cab852"> | Сервисные аккаунты, роли      |
+| 5   | Managed Databases    | <input type="checkbox" unchecked id="0d2518"> | PostgreSQL, MySQL, Redis      |
+| 6   | Kubernetes           | <input type="checkbox" unchecked id="166ce6"> | Кластеры, deployment'ы        |
+| 7   | CI/CD                | <input type="checkbox" unchecked id="ad1cd9"> | Деплой приложений             |
+| 8   | Terraform            | <input type="checkbox" unchecked id="7b6b19"> | Provider, ресурсы, state      |
+| 9   | Monitoring & Logging | <input type="checkbox" unchecked id="aefb98"> | Метрики, алерты, сбор логов   |
+| 10  | Serverless           | <input type="checkbox" unchecked id="98c61d"> | Cloud Functions, API Gateway  |
 
 ---
 
@@ -48,3 +48,9 @@
 - [Официальная документация](https://yandex.cloud/ru/docs/)
 - [Программа сертификации](https://yandex.cloud/ru/certification/devops)
 - [Yandex Cloud CLI](https://yandex.cloud/ru/docs/cli/)
+
+---
+
+## Ежедневные заметки
+
+- [[00 - Daily Notes/Daily Notes|Все заметки]]
