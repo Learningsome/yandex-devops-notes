@@ -1,0 +1,13 @@
+{
+  "newFileLocation": "current",
+  "newFileFolderPath": "12-Notes",
+  "attachmentFolderPath": "12-Notes/Attachments",
+  "useMarkdownLinks": true,
+  "foldHeading": true,
+  "foldCode": false,
+  "showLineNumber": true,
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "alwaysUpdateLinks": true,
+  "promptDelete": false
+}

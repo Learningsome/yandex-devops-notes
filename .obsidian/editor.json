@@ -1,0 +1,7 @@
+{
+  "format": "YYYY-MM-DD",
+  "timeFormat": "HH:mm",
+  "dateFormat": "YYYY-MM-DD",
+  "weekStart": "monday",
+  "language": "ru"
+}
