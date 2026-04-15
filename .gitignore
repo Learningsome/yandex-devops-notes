@@ -4,6 +4,9 @@
 .obsidian/hotkeys.json
 .obsidian/appearance.json
 .obsidian/themes/
+.obsidian/dataview.json
+.obsidian/editor.json
+.obsidian/graph.json
 
 # Qwen Code
 .qwen/
