@@ -1,12 +1,5 @@
 # Obsidian
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/hotkeys.json
-.obsidian/appearance.json
-.obsidian/themes/
-.obsidian/dataview.json
-.obsidian/editor.json
-.obsidian/graph.json
+.obsidian/
 
 # Qwen Code
 .qwen/
